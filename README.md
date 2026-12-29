@@ -1,10 +1,16 @@
 # atlas-033-scream
 
-Open-source distortion plugin
+**Rasp stage** · Fold a fuzz signal through a drawn transfer curve.
+
+![Atlas 033 Rasp stage CLAP editor with Fuzz, Bite, Filter and Fold controls](docs/screenshot.png)
+
+[More in Saturation and distortion](https://github.com/offlineartisan/gedk-atlas#saturation-and-distortion) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [Cure-Audio/Scream](https://github.com/Cure-Audio/Scream) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Open-source distortion plugin
 
 ## Download (Linux & macOS CLAP)
 
