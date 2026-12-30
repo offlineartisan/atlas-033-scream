@@ -1,6 +1,6 @@
 [package]
 name = "atlas-033-scream"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Open-source distortion plugin"
